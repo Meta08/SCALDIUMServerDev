@@ -1,0 +1,15 @@
+{
+  "render-threads-enabled": true,
+  "maps": {
+    "world": {
+      "update-enabled": true
+    },
+    "dim_1": {
+      "update-enabled": true
+    },
+    "dim1": {
+      "update-enabled": true
+    }
+  },
+  "hidden-players": []
+}
