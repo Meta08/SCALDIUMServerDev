@@ -1,0 +1,88 @@
+(import):
+  structure:
+    parameters:
+      <name>: extractor
+      <build-duration-factor>: '-45 seconds'
+      <extra-holograms>:
+        - "{$p}{$$words.resource-points}{$colon} {$s}%fancy@extractor_collected_resource_points%"
+        - '{? needs_fuel ? "{$p}{$$words.fuel}{$colon} {$s}%fancy@fuel%{$sep}/{$s}%fancy@max_fuel%"}'
+      <durability-factor>: 100
+      <material-1>: GOLD_BLOCK
+      <material-2>: DIAMOND_BLOCK
+      <material-3>: EMERALD_BLOCK
+
+name: "{$p}Extractor"
+type: extractor
+default-name: 'Extractor'
+max-level: 3
+upgrade-cost: lvl * 1000
+
+durability: '100 * level'
+
+limits:
+  per-land: 5
+  total: 50
+
+cost: 2000
+sell: 1000
+capacity: 500
+
+conditions:
+  purchase:
+    'kingdoms_kingdom_level < 3': '{$$kingdom-levels.III}'
+  upgrade:
+    'level == 1 && kingdoms_kingdom_level < 4': '{$$kingdom-levels.IV}'
+    'level == 2 && kingdoms_kingdom_level < 5': '{$$kingdom-levels.V}'
+
+sounds:
+  1:
+    teleport-sound: BLOCK_PORTAL_TRAVEL, 0.5, 1.0
+    fuel-fill: BLOCK_FIRE_EXTINGUISH
+
+fuel:
+  enabled: true
+  capacity: lvl * 1000
+  allow-hoppers: true
+
+  # https://github.com/CryptoMorin/KingdomsX/wiki/Config#item-matchers
+  variants:
+    first:
+      material: COAL
+      fill-amount-per-item: 5
+    second:
+      material: CHARCOAL
+      fill-amount-per-item: 3
+    third:
+      material: BLAZE_ROD
+      fill-amount-per-item: 100
+
+# Note: The "every" option here also affect how often the
+# holograms update if the main hologram system is set to MANUAL.
+generator:
+  1: # Lvl 1
+    amount: 1
+    fuel: 0.5
+    every: 25sec
+  2: # Lvl 2
+    amount: 1
+    fuel: 0.4
+    every: 20sec
+  3: # Lvl 3
+    amount: 1
+    fuel: 0.3
+    every: 10sec
+
+item:
+  1:
+    name: "{$p}Extractors"
+    material: MUSIC_DISC_CAT
+    lore: |
+      {$dot} {$p}Level{$colon} {$s}%roman@level%
+
+      {$s}Extractors will produce resource points.
+      {$s}You can collect the resource points
+      at any time.
+
+      {$dot} {$p}Fuel{$colon} {$s}%fuel%
+      {$dot} {$p}Every{$colon} {$s}%every%
+      {$dot} {$p}Resource Points{$colon} {$s}%resource-points%

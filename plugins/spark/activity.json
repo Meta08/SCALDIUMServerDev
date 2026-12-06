@@ -1,0 +1,67 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "_Meta",
+      "uniqueId": "46be2e13-1bd5-4200-9bbd-c9b6052f20ee"
+    },
+    "time": 1792239333402,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "file",
+      "value": "plugins\\spark\\heapsummary-2026-10-17_14.15.33.sparkheap"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "_Meta",
+      "uniqueId": "46be2e13-1bd5-4200-9bbd-c9b6052f20ee"
+    },
+    "time": 1792239295274,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "plugins\\spark\\profile-2026-10-17_14.14.55.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "_Meta",
+      "uniqueId": "46be2e13-1bd5-4200-9bbd-c9b6052f20ee"
+    },
+    "time": 1792238939191,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "plugins\\spark\\profile-2026-10-17_14.08.59.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "_Meta",
+      "uniqueId": "46be2e13-1bd5-4200-9bbd-c9b6052f20ee"
+    },
+    "time": 1792231904569,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/oy9SKNByh5"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "_Meta",
+      "uniqueId": "46be2e13-1bd5-4200-9bbd-c9b6052f20ee"
+    },
+    "time": 1792224506587,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/mFSYsQLBsB"
+    }
+  }
+]

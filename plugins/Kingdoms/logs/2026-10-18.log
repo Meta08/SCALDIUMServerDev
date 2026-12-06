@@ -1,0 +1,49 @@
+
+
+[09:05:38] Starting daily checks services...
+[09:05:38] Timezone: Europe/Paris
+[09:05:38] Cycle time: 12:00
+[09:05:38] Integrations:
+[09:05:38]   | Citizens found.
+[09:05:38] Last perform: 2026-10-17T07:14:31.779
+[09:05:38]   | MyPet not found.
+[09:05:38]   | MCPets not found.
+[09:05:38]   | CombatPets not found.
+[09:05:38]   | SimplePets not found.
+[09:05:38]   | MVdWPlaceholderAPI not found.
+[09:05:38]   | PlaceholderAPI not found.
+[09:05:38]   | ProjectKorra not found.
+[09:05:38]   | WorldGuard found and hooked.
+[09:05:38]   | Vault found and hooked.
+[09:05:38]   | AuthMe not found.
+[09:05:38]   | DiscordSRV not found.
+[09:05:38]   | LuckPerms found and hooked.
+[09:05:38]   | MythicMobs not found.
+[09:05:38]   | Essentials found and hooked.
+[09:05:38]   | CMI not found.
+[09:05:38]   | Slimefun not found.
+[09:05:38]   | Nova not found.
+[09:05:38]   | dynmap not found.
+[09:05:38]   | BlueMap found and hooked.
+[09:05:38]   | squaremap not found.
+[09:05:38]   | Pl3xMap not found.
+[09:05:38] Setting up nations data...
+[09:05:38] Done, loaded a total of 1 nations. Took 156ms
+[09:05:38] Setting up kingdoms data...
+[09:05:38] Done, loaded a total of 1 kingdoms. Took 50ms
+[09:05:38] Successfully registered LuckPerms context.
+[09:05:38] Checking for updates...
+[09:05:38] -=-=-=-=-=-=-=-=-=-=-=-=-
+There is an update available!
+Current Version: v1.17.26
+Latest Version: v1.17.27.3
+-=-=-=-=-=-=-=-=-=-=-=-=-
+[09:05:38] Loaded a total of 40 schematics. from schematics
+[09:05:38] [ProlongedTask/Daily Checks] Triggered reminder. Next: 01:54:22
+[11:00:00] [ProlongedTask/Daily Checks] Triggered reminder. Next: 00:30:00
+[11:30:00] [ProlongedTask/Daily Checks] Triggered reminder. Next: 00:20:00
+[11:50:00] [ProlongedTask/Daily Checks] Triggered reminder. Next: 00:09:00
+[11:59:00] [ProlongedTask/Daily Checks] Triggered reminder. Next: 00:00:30
+[11:59:30] [ProlongedTask/Daily Checks] Triggered reminder. Next: 00:00:15
+[11:59:45] [ProlongedTask/Daily Checks] Triggered reminder. Next: 00:00:10
+[12:00:00] Performing daily checks...

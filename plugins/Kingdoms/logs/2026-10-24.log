@@ -1,0 +1,130 @@
+
+
+[02:12:38] Starting daily checks services...
+[02:12:38] Timezone: Europe/Paris
+[02:12:38] Integrations:
+[02:12:38] Cycle time: 12:00
+[02:12:38]   | Citizens found.
+[02:12:38] Last perform: 2026-10-18T12:00:00.227
+[02:12:38]   | MyPet not found.
+[02:12:38]   | MCPets not found.
+[02:12:38]   | CombatPets not found.
+[02:12:38]   | SimplePets not found.
+[02:12:38]   | MVdWPlaceholderAPI not found.
+[02:12:38]   | PlaceholderAPI not found.
+[02:12:38]   | ProjectKorra not found.
+[02:12:38]   | WorldGuard found and hooked.
+[02:12:38]   | Vault found and hooked.
+[02:12:38]   | AuthMe not found.
+[02:12:38]   | DiscordSRV not found.
+[02:12:38] Performing daily checks...
+[02:12:38]   | LuckPerms found and hooked.
+[02:12:38]   | MythicMobs not found.
+[02:12:38]   | Essentials found and hooked.
+[02:12:38]   | CMI not found.
+[02:12:38]   | Slimefun not found.
+[02:12:38]   | Nova not found.
+[02:12:38]   | dynmap not found.
+[02:12:38]   | BlueMap found and hooked.
+[02:12:38]   | squaremap not found.
+[02:12:38]   | Pl3xMap not found.
+[02:12:38] Setting up nations data...
+[02:12:38] Done, loaded a total of 1 nations. Took 112ms
+[02:12:38] Setting up kingdoms data...
+[02:12:38] Done, loaded a total of 1 kingdoms. Took 47ms
+[02:12:38] Successfully registered LuckPerms context.
+[02:12:38] Checking for updates...
+[02:12:38] -=-=-=-=-=-=-=-=-=-=-=-=-
+There is an update available!
+Current Version: v1.17.26
+Latest Version: v1.17.27.3
+-=-=-=-=-=-=-=-=-=-=-=-=-
+[02:12:38] Loaded a total of 40 schematics. from schematics
+[02:12:38] Performing daily checks...
+[06:09:27] Plugin disabled
+
+
+[06:13:01] Starting daily checks services...
+[06:13:01] Timezone: Europe/Paris
+[06:13:01] Cycle time: 12:00
+[06:13:01] Integrations:
+[06:13:01] Last perform: 2026-10-24T14:12:38.420
+[06:13:01]   | Citizens found.
+[06:13:01]   | MyPet not found.
+[06:13:01]   | MCPets not found.
+[06:13:01]   | CombatPets not found.
+[06:13:01]   | SimplePets not found.
+[06:13:01]   | MVdWPlaceholderAPI not found.
+[06:13:01]   | PlaceholderAPI not found.
+[06:13:01]   | ProjectKorra not found.
+[06:13:01]   | WorldGuard found and hooked.
+[06:13:01]   | Vault found and hooked.
+[06:13:01]   | AuthMe not found.
+[06:13:01]   | DiscordSRV not found.
+[06:13:01]   | LuckPerms found and hooked.
+[06:13:01]   | MythicMobs not found.
+[06:13:01]   | Essentials found and hooked.
+[06:13:01]   | CMI not found.
+[06:13:01]   | Slimefun not found.
+[06:13:01]   | Nova not found.
+[06:13:01]   | dynmap not found.
+[06:13:01]   | BlueMap found and hooked.
+[06:13:01]   | squaremap not found.
+[06:13:01]   | Pl3xMap not found.
+[06:13:01] Setting up nations data...
+[06:13:01] Done, loaded a total of 1 nations. Took 60ms
+[06:13:01] Setting up kingdoms data...
+[06:13:01] Done, loaded a total of 1 kingdoms. Took 50ms
+[06:13:01] Successfully registered LuckPerms context.
+[06:13:01] Checking for updates...
+[06:13:01] -=-=-=-=-=-=-=-=-=-=-=-=-
+There is an update available!
+Current Version: v1.17.26
+Latest Version: v1.17.27.3
+-=-=-=-=-=-=-=-=-=-=-=-=-
+[06:13:01] Loaded a total of 40 schematics. from schematics
+[06:13:01] [ProlongedTask/Daily Checks] Triggered reminder. Next: 14:46:58
+[06:15:08] Plugin disabled
+
+
+[06:17:42] Starting daily checks services...
+[06:17:42] Timezone: Europe/Paris
+[06:17:42] Integrations:
+[06:17:42] Cycle time: 12:00
+[06:17:42]   | Citizens found.
+[06:17:42]   | MyPet not found.
+[06:17:42]   | MCPets not found.
+[06:17:42] Last perform: 2026-10-24T14:12:38.420
+[06:17:42]   | CombatPets not found.
+[06:17:42]   | SimplePets not found.
+[06:17:42]   | MVdWPlaceholderAPI not found.
+[06:17:42]   | PlaceholderAPI not found.
+[06:17:42]   | ProjectKorra not found.
+[06:17:42]   | WorldGuard found and hooked.
+[06:17:42]   | Vault found and hooked.
+[06:17:42]   | AuthMe not found.
+[06:17:42]   | DiscordSRV not found.
+[06:17:42]   | LuckPerms found and hooked.
+[06:17:42]   | MythicMobs not found.
+[06:17:42]   | Essentials found and hooked.
+[06:17:42]   | CMI not found.
+[06:17:42]   | Slimefun not found.
+[06:17:42]   | Nova not found.
+[06:17:42]   | dynmap not found.
+[06:17:42]   | BlueMap found and hooked.
+[06:17:42]   | squaremap not found.
+[06:17:42]   | Pl3xMap not found.
+[06:17:42] Setting up nations data...
+[06:17:42] Done, loaded a total of 1 nations. Took 62ms
+[06:17:42] Setting up kingdoms data...
+[06:17:42] Done, loaded a total of 1 kingdoms. Took 28ms
+[06:17:42] Successfully registered LuckPerms context.
+[06:17:42] Checking for updates...
+[06:17:42] -=-=-=-=-=-=-=-=-=-=-=-=-
+There is an update available!
+Current Version: v1.17.26
+Latest Version: v1.17.27.3
+-=-=-=-=-=-=-=-=-=-=-=-=-
+[06:17:42] Loaded a total of 40 schematics. from schematics
+[06:17:42] [ProlongedTask/Daily Checks] Triggered reminder. Next: 14:42:17
+[06:30:54] Plugin disabled

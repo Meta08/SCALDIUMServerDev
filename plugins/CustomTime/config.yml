@@ -1,0 +1,21 @@
+# CustomTime Configuration
+# Time formats: 30s, 10m, 1h, 1d or ticks (plain number)
+
+# Active mode: VANILLA (no changes), SIMPLE (simple mode), ADVANCED (advanced mode), REALTIME (realtime sync mode)
+active-mode: SIMPLE
+
+# SIMPLE mode settings
+simple:
+  day-duration: 10m
+  night-duration: 5m
+
+# ADVANCED mode settings
+advanced:
+  sunrise-duration: 1m
+  day-duration: 8m
+  sunset-duration: 1m
+  night-duration: 5m
+
+# REALTIME mode settings
+realtime:
+  timezone-offset: 0 # UTC offset in hours

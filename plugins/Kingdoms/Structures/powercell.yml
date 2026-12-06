@@ -1,0 +1,53 @@
+(import):
+  structure:
+    parameters:
+      <name>: powercell
+      <build-duration-factor>: '+5 minutes'
+      <durability-factor>: 100
+      <material-1>: REDSTONE_LAMP
+      <material-2>: TARGET
+      <material-3>: TARGET
+
+name: "&4Powercell"
+type: powercell
+default-name: 'Powercell'
+max-level: 2
+upgrade-cost: 10000
+dont-update-holograms: true
+
+conditions:
+  purchase:
+    'kingdoms_kingdom_level < 2': '{$$kingdom-levels.II}'
+  upgrade:
+    'level == 1 && kingdoms_kingdom_level < 4': '{$$kingdom-levels.IV}'
+
+cost: 1000
+sell: 500
+item:
+  1:
+    name: "&bPowercell"
+    material: MUSIC_DISC_BLOCKS
+    flags: [ALL]
+    lore: |
+      {$dot} {$p}Level{$colon} {$s}%roman@level%
+
+      {$sep}Chunks next to a chunk
+      with a power cell cannot be
+      invaded without invading the
+      power cell first.
+      &cDoes not work on other power cell lands.
+      {$dot} {$p}Level{$colon} {$s}%roman@level%
+building:
+  1:
+    # [Final]
+    functional-points: &fnPoints
+      0, 1, 0:
+        - {type: activation, name: main}
+        - {type: interaction, name: main}
+        - {type: manual, name: main}
+  2:
+    # [Final]
+    functional-points: *fnPoints
+  3:
+    # [Final]
+    functional-points: *fnPoints

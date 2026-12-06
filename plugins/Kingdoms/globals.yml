@@ -1,0 +1,8 @@
+config-migration:
+  last-fresh-version: 1.17.26
+updates:
+  languages: {}
+prolonged-tasks:
+  daily-checks: 1792843958420
+enginehub:
+  setup-version: 2

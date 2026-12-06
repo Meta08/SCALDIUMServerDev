@@ -1,0 +1,939 @@
+
+# The phrases support full color (hex) code, and some variables.
+
+# Keep in mind that some variables will not work for certain lines.
+
+# Just keep them where there are now and everything will be okay :)
+
+# Some lines can have global variables set. For the player who will be affected. For example /heal Zrips then Zrips data will be used as variable
+
+# [serverName] to show server name
+
+# [playerName] to show target player name
+
+# [playerDisplayName] to show target player display name
+
+# [lvl] to show target player level
+
+# [exp] to show target player total exp
+
+# [hp] to show target player health
+
+# [maxHp] to show target player max health
+
+# [hunger] to show target player hunger level
+
+# [gameMode] to show target player gamemode
+
+# [prefix] to show target player prefix if possible
+
+# [suffix] to show target player suffix if possible
+
+# Sender is console or player who performs the command. For example Zrips performs /heal Zhax then Zrips data will be used
+
+# [senderName] to show Sender player name
+
+# [senderDisplayName] to show Sender player display name
+
+# [senderLvl] to show Sender player level
+
+# [senderExp] to show Sender player total exp
+
+# [senderHp] to show Sender player health
+
+# [senderMaxHp] to show Sender player max health
+
+# [senderHunger] to show Sender player hunger level
+
+# [senderGameMode] to show Sender player gamemode
+
+# [senderPrefix] to show Sender player prefix if possible
+
+# [senderSuffix] to show Sender player suffix if possible
+
+# Source is player which is being used for extra info. For example Zrips performs /tp Zhax Zrips then Zhax data will be used as its location is being taken for new player location
+
+# [sourceName] to show source player name
+
+# [sourceDisplayName] to show source player display name
+
+# [sourceLvl] to show source player level
+
+# [sourceExp] to show source player total exp
+
+# [sourceHp] to show source player health
+
+# [sourceMaxHp] to show source player max health
+
+# [sourceHunger] to show source player hunger level
+
+# [sourceGameMode] to show source player gamemode
+
+# [sourcePrefix] to show source player prefix if possible
+
+# [sourceSuffix] to show source player suffix if possible
+
+# ***********************************************
+
+# Some lines support the option to send them to custom places, like action bar, title, sub-title, or even create JSON/clickable messages
+
+# If the line starts with !toast! then player will get toast message (advancement popup, only 1.12 and up). Some extra variables can be used to define type and icon. example: !toast! -t:goal -icon:paper Hello world!
+
+# If the line starts with !actionbar! then player will get action bar message defined after this variable
+
+# If the line starts with !actionbar:[seconds]! then player will get action bar message for a defined amount of time
+
+# If the line starts with !broadcast! then everyone will receive message. You can add extra !toast! !actionbar! or !title! to send message for everyone to specific place, in example !broadcast!!title!
+
+# If the line starts with !customtext:[cTextName]! then custom text will be taken by name provided and shown for player. In case it is used after !broadcast! then everyone who is online will get this custom text message
+
+# If the line starts with !title! then player will get title message defined after this variable, in addition it can contain !subtitle! which will add subtitle message
+
+# If the line starts with !bossbar:[name]-[timer]! then player will get bossbar message defined after this variable, in addition you can define how long this message will be visible. You need to define bossbar name which can be anything you want, but lines with same name will override each other to prevent stacking
+
+# To include clickable messages: <T>Text</T><H>Hover text</H><C>command</C><SC>Suggested text</SC>
+
+# <T> and </T> required, other is optional
+
+# Use /n to break line
+
+# To have more than one JSON message use <Next>
+
+# <C> performs command as a player who clicked
+
+# <CC> performs command from console once
+
+# <CCI> performs command from console every time player clicks text
+
+# <URL> includes url
+
+info:
+  # Use !prefix! in any locale line to automatically include this prefix
+  prefix: '{gcp}[{gcn}CMI{gcp}] '
+  NoPermission: '{gcw}You don''t have permission!'
+  CantHavePermission: '{gcw}You can''t have this permission!'
+  WrongGroup: '{gcw}You are in wrong group for this!'
+  NoPlayerPermission: '{gcw}[playerName] doesn''t have permission for: [permission]'
+  Ingame: '{gcw}You can only use this in game!'
+  NoInformation: '{gcw}No information found!'
+  Console: '{gcp}Server'
+  FromConsole: '{gcw}You can only use this in the console!'
+  NotOnline: '{gcw}The player is not online!'
+  NotOffline: '{gcw}The player is not offline!'
+  NobodyOnline: '{gcw}There is no one online!'
+  NoPlayer: '{gcw}Can''t find player with this name! ({gcs}[name]{gcw})'
+  NoCommand: '{gcw}There is no command by this name!'
+  cantFindCommand: '{gcn}Couldn''t find {gcs}[%1] {gcn}command, did you mean {gcs}[%2]{gcn}?'
+  nolocation: '{gcp}Can''t find suitable location'
+  FeatureNotEnabled: '{gcw}This feature is not enabled!'
+  ModuleNotEnabled: '{gcw}This module is not enabled!'
+  versionNotSupported: '{gcw}Server version is not supported for this feature'
+  spigotNotSupported: '{gcw}You need PaperSpigot branch type server for this to work'
+  bungeeNoGo: '{gcw}This feature will not work on bungee network based servers'
+  clickToTeleport: '{gcp}Click to teleport'
+  UseMaterial: '{gcd}Please use material names!'
+  IncorrectMaterial: '{gcd}Incorrect material name!'
+  UseInteger: '{gcd}Please use numbers!'
+  UseBoolean: '{gcd}Please use True or False!'
+  NoLessThan: '{gcd}Number can''t be less than {gcs}[amount]{gcd}!'
+  NoMoreThan: '{gcd}Value can''t be more than {gcs}[amount]'
+  NoWorld: '{gcd}Can''t find world with this name!'
+  IncorrectLocation: '{gcd}Location defined incorrectly!'
+  Show: '{gcp}Show'
+  Remove: '{gcd}Remove'
+  Back: '{gcp}Back'
+  Forward: '{gcp}Forward'
+  Update: '{gcp}Update'
+  Save: '{gcp}Save'
+  Delete: '{gcd}Delete'
+  Click: '{gcp}Click'
+  Preview: '{gcp}Preview'
+  PasteOld: '{gcp}Paste old'
+  ClickToPaste: '{gcp}Click to paste into chat'
+  CantTeleportWorld: '{gcp}You can''t teleport to this world'
+  CantTeleportNoWorld: '{gcw}Target world doesn''t exist. Teleportation canceled'
+  ClickToConfirmDelete: '{gcp}Click to confirm removal of {gcs}[name]'
+  ClickToConfirm: '{gcp}Click to confirm'
+  teleported: '{gcp}You have been teleported.'
+  PlayerSpliter: '{gcp}----- {gcs}[playerDisplayName] {gcp}-----'
+  Spliter: '{gcp}--------------------------------------------------'
+  SpliterValue: '{gcp}------------------ {gcs}[value] {gcp}------------------'
+  singleSpliter: '{gcp}-'
+  SpliterMiddle: ' {gcs}[value] '
+  ListSpliter: ', '
+  ProgressBarFill: '{gcu}▏'
+  ProgressBarEmpty: '{gcn}▏'
+  nothingInHand: '!actionbar!{gcp}You need to hold item in hand'
+  nothingInHandLeather: '{gcp}You need to hold leather item in hand'
+  nothingToShow: '{gcp}Nothing to show'
+  noItem: '{gcw}Can''t find item'
+  dontHaveItem: '{gcw}You don''t have {gcs}[amount]x [itemName] {gcw}in your inventory'
+  wrongWorld: '{gcw}Can''t do this in this world'
+  differentWorld: '{gcw}Different worlds'
+  HaveItem: '{gcw}You have {gcs}[amount]x [itemName] {gcw}in your inventory'
+  cantDoInGamemode: '{gcp}You can''t do this in this game mode'
+  cantDoForPlayer: '{gcp}You can''t do this to {gcs}[playerDisplayName]'
+  cantDoForYourSelf: '{gcp}You can''t do this to yourself'
+  cantDetermineMobType: '{gcw}Can''t determine mob type from {gcs}[type] {gcw}variable'
+  cantRename: '!actionbar!{gcp}You can''t use this name'
+  confirmRedefine: '{gcp}Click to confirm redefining'
+  cantEdit: '{gcp}You can''t edit this'
+  wrongName: '{gcw}Wrong name'
+  unknown: unknown
+  invalidName: '{gcw}Invalid name'
+  alreadyexist: '{gcd}This name is taken'
+  dontexist: '{gcd}Nothing found by this name'
+  worldDontExist: '{gcw}Target world can''t be accessed anymore. Can''t teleport you
+    there!'
+  notSet: not set
+  lookAtSign: '{gcp}Look at sign'
+  lookAtBlock: '{gcp}Look at block'
+  lookAtEntity: '{gcp}Look at entity'
+  noSpace: '{gcp}Not enough free space'
+  notOnGround: '{gcp}You can''t perform this while flying'
+  bungee:
+    Online: '{gcu}Online'
+    Offline: '{gcn}Offline'
+    not: '{gcw}Server doesn''t belong to bungee network'
+    noserver: '{gcw}Can''t find server by this name!'
+    server: '{gcp}Server: {gcs}[name]'
+  variables:
+    am: AM
+    pm: PM
+    Online: '{gcu}Online'
+    Offline: '{gcd}Offline'
+    TrueColor: '{gcu}'
+    FalseColor: '{gcd}'
+    'True': '{gcu}True'
+    'False': '{gcd}False'
+    Enabled: '{gcu}Enabled'
+    Disabled: '{gcd}Disabled'
+    survival: Survival
+    creative: Creative
+    adventure: Adventure
+    spectator: Spectator
+    flying: Flying
+    notflying: Not flying
+  Inventory:
+    Full: '{gcd}Your inventory is full. Can''t add item'
+    FullDrop: '{gcd}Not all items fit in your inventory. They have been dropped on
+      ground'
+  TimeNotRecorded: '{gcp}-No record-'
+  months: '{gcs}[months] {gcp}months '
+  oneMonth: '{gcs}[months] {gcp}month '
+  weeks: '{gcs}[weeks] {gcp}weeks '
+  oneWeek: '{gcs}[weeks] {gcp}week '
+  years: '{gcs}[years] {gcp}years '
+  oneYear: '{gcs}[years] {gcp}year '
+  day: '{gcs}[days] {gcp}days '
+  oneDay: '{gcs}[days] {gcp}day '
+  hour: '{gcs}[hours] {gcp}hours '
+  oneHour: '{gcs}[hours] {gcp}hour '
+  min: '{gcs}[mins] {gcp}min '
+  sec: '{gcs}[secs] {gcp}sec '
+  time:
+    separator: '{gcn}:'
+    short:
+      year: '{gcs}[years]{gcp}Y'
+      month: '{gcs}[months]{gcp}M'
+      day: '{gcs}[days]{gcp}d'
+      hour: '{gcs}[hours]{gcp}h'
+      min: '{gcs}[mins]{gcp}m'
+      sec: '{gcs}[secs]{gcp}s'
+  nextPageConsole: '{gcn}For next page perform {gcs}[command]'
+  prevPage: '{gcn}----<< {gcp}Prev '
+  prevCustomPage: '{gcn}----<< {gcp}[value] '
+  prevPageGui: '{gcp}Previous page '
+  prevPageClean: '{gcp}Prev '
+  prevPageOff: '{gcn}----<< {gcp}Prev '
+  prevCustomPageOff: '{gcn}----<< {gcp}[value] '
+  prevPageHover: '{gcp}<<<'
+  firstPageHover: '{gcp}|<'
+  nextPage: '{gcp} Next {gcn}>>----'
+  nextCustomPage: '{gcp} [value] {gcn}>>----'
+  nextPageGui: '{gcp}Next Page'
+  nextPageClean: '{gcp} Next'
+  nextPageOff: '{gcp} Next {gcn}>>----'
+  nextCustomPageOff: '{gcs} [value] {gcn}>>----'
+  nextPageHover: '{gcp}>>>'
+  lastPageHover: '{gcp}>|'
+  pageCount: '{gcn}[current]{gcp}/{gcn}[total]'
+  pageCountHover: '{gcs}[totalEntries] entries'
+  skullOwner: '!actionbar!{gcp}Owner:&r [playerName]'
+  mobHeadName: '{gcp}Head of {gcs}[mobName]'
+  circle: '{gcp}Circle'
+  square: '{gcp}Square'
+  clear: '{gcp}Clear'
+  protectedArea: '{gcw}Protected area. Can''t do this here.'
+  valueToLong: '{gcp}Value is too high. Max: [max]'
+  valueToShort: '{gcp}Value is too low. Min: [min]'
+  pickIcon: '{gcp}Pick icon'
+  reset: '{gcp}Press {gcs}Q {gcp}to reset'
+  basicDirection: '{gcp}Pitch:{gcs}[x] {gcp}Yaw:{gcs}[y]'
+  fullDirection: '{gcp}Pitch:{gcs}[x] {gcp}Yaw:{gcs}[y] {gcp}Roll:{gcs}[z]'
+  basicScale: '{gcp}Width:{gcs}[x] {gcp}Height:{gcs}[y]'
+  fullScale: '{gcp}Width:{gcs}[x] {gcp}Height:{gcs}[y] {gcp}Depth:{gcs}[z]'
+  basicVector: '{gcp}X:{gcs}[x] {gcp}Y:{gcs}[y]'
+  fullVector: '{gcp}X:{gcs}[x] {gcp}Y:{gcs}[y] {gcp}Z:{gcs}[z]'
+  incorrectColor: '{gcw}Color defined incorrectly!'
+  updateSpeed: '{gcp}Update speed: {gcs}[value]'
+  serializeAndShow: '{gcp}Serialize and show'
+  amount: '{gcp}Amount: {gcs}[value]'
+  speed: '{gcp}Speed: {gcs}[value]'
+  color: '{gcp}Color: [color]Example'
+  duration: '{gcp}Duration: [value]'
+  size: '{gcp}Size: [value]'
+  value: '{gcp}Value: [value]'
+  Spawner: '&r[type] Spawner'
+  DamageCause:
+    block_explosion: Explosion
+    campfire: campfire
+    contact: Block Damage
+    cramming: cramming
+    custom: Unknown
+    dragon_breath: Dragon breath
+    drowning: Drowning
+    dryout: dryout
+    entity_attack: Entity attack
+    entity_explosion: Explosion
+    entity_sweep_attack: entity sweep attack
+    fall: Fall
+    falling_block: Falling block
+    fire: Fire
+    fire_tick: Fire
+    fly_into_wall: Fly into wall
+    freeze: freeze
+    hot_floor: Magma block
+    kill: kill
+    lava: Lava
+    lightning: Lightning
+    magic: Magic
+    melting: Melting
+    poison: Poison
+    projectile: Projectile
+    sonic_boom: sonic boom
+    starvation: Starvation
+    suffocation: Suffocation
+    suicide: Suicide
+    thorns: Thorns
+    void: Void
+    wither: Wither
+    world_border: world border
+  EntityType:
+    adorn_cone: Adorn cone
+    adorn_seat: Adorn seat
+    alexsmobs_alligator_snapping_turtle: Alexsmobs alligator snapping turtle
+    alexsmobs_anaconda: Alexsmobs anaconda
+    alexsmobs_anaconda_part: Alexsmobs anaconda part
+    alexsmobs_anteater: Alexsmobs anteater
+    alexsmobs_bald_eagle: Alexsmobs bald eagle
+    alexsmobs_banana_slug: Alexsmobs banana slug
+    alexsmobs_bison: Alexsmobs bison
+    alexsmobs_blobfish: Alexsmobs blobfish
+    alexsmobs_blue_jay: Alexsmobs blue jay
+    alexsmobs_bone_serpent: Alexsmobs bone serpent
+    alexsmobs_bone_serpent_part: Alexsmobs bone serpent part
+    alexsmobs_bunfungus: Alexsmobs bunfungus
+    alexsmobs_cachalot_echo: Alexsmobs cachalot echo
+    alexsmobs_cachalot_whale: Alexsmobs cachalot whale
+    alexsmobs_caiman: Alexsmobs caiman
+    alexsmobs_capuchin_monkey: Alexsmobs capuchin monkey
+    alexsmobs_catfish: Alexsmobs catfish
+    alexsmobs_centipede_body: Alexsmobs centipede body
+    alexsmobs_centipede_head: Alexsmobs centipede head
+    alexsmobs_centipede_tail: Alexsmobs centipede tail
+    alexsmobs_cockroach: Alexsmobs cockroach
+    alexsmobs_cockroach_egg: Alexsmobs cockroach egg
+    alexsmobs_comb_jelly: Alexsmobs comb jelly
+    alexsmobs_cosmaw: Alexsmobs cosmaw
+    alexsmobs_cosmic_cod: Alexsmobs cosmic cod
+    alexsmobs_crimson_mosquito: Alexsmobs crimson mosquito
+    alexsmobs_crocodile: Alexsmobs crocodile
+    alexsmobs_crow: Alexsmobs crow
+    alexsmobs_devils_hole_pupfish: Alexsmobs devils hole pupfish
+    alexsmobs_dropbear: Alexsmobs dropbear
+    alexsmobs_elephant: Alexsmobs elephant
+    alexsmobs_emu: Alexsmobs emu
+    alexsmobs_emu_egg: Alexsmobs emu egg
+    alexsmobs_endergrade: Alexsmobs endergrade
+    alexsmobs_enderiophage: Alexsmobs enderiophage
+    alexsmobs_enderiophage_rocket: Alexsmobs enderiophage rocket
+    alexsmobs_farseer: Alexsmobs farseer
+    alexsmobs_fart: Alexsmobs fart
+    alexsmobs_flutter: Alexsmobs flutter
+    alexsmobs_fly: Alexsmobs fly
+    alexsmobs_flying_fish: Alexsmobs flying fish
+    alexsmobs_frilled_shark: Alexsmobs frilled shark
+    alexsmobs_froststalker: Alexsmobs froststalker
+    alexsmobs_gazelle: Alexsmobs gazelle
+    alexsmobs_gelada_monkey: Alexsmobs gelada monkey
+    alexsmobs_giant_squid: Alexsmobs giant squid
+    alexsmobs_gorilla: Alexsmobs gorilla
+    alexsmobs_grizzly_bear: Alexsmobs grizzly bear
+    alexsmobs_gust: Alexsmobs gust
+    alexsmobs_guster: Alexsmobs guster
+    alexsmobs_hammerhead_shark: Alexsmobs hammerhead shark
+    alexsmobs_hemolymph: Alexsmobs hemolymph
+    alexsmobs_hummingbird: Alexsmobs hummingbird
+    alexsmobs_ice_shard: Alexsmobs ice shard
+    alexsmobs_jerboa: Alexsmobs jerboa
+    alexsmobs_kangaroo: Alexsmobs kangaroo
+    alexsmobs_komodo_dragon: Alexsmobs komodo dragon
+    alexsmobs_laviathan: Alexsmobs laviathan
+    alexsmobs_leafcutter_ant: Alexsmobs leafcutter ant
+    alexsmobs_lobster: Alexsmobs lobster
+    alexsmobs_maned_wolf: Alexsmobs maned wolf
+    alexsmobs_mantis_shrimp: Alexsmobs mantis shrimp
+    alexsmobs_mimicube: Alexsmobs mimicube
+    alexsmobs_mimic_octopus: Alexsmobs mimic octopus
+    alexsmobs_moose: Alexsmobs moose
+    alexsmobs_mosquito_spit: Alexsmobs mosquito spit
+    alexsmobs_mudskipper: Alexsmobs mudskipper
+    alexsmobs_mud_ball: Alexsmobs mud ball
+    alexsmobs_mungus: Alexsmobs mungus
+    alexsmobs_murmur: Alexsmobs murmur
+    alexsmobs_murmur_head: Alexsmobs murmur head
+    alexsmobs_orca: Alexsmobs orca
+    alexsmobs_platypus: Alexsmobs platypus
+    alexsmobs_pollen_ball: Alexsmobs pollen ball
+    alexsmobs_potoo: Alexsmobs potoo
+    alexsmobs_raccoon: Alexsmobs raccoon
+    alexsmobs_rain_frog: Alexsmobs rain frog
+    alexsmobs_rattlesnake: Alexsmobs rattlesnake
+    alexsmobs_rhinoceros: Alexsmobs rhinoceros
+    alexsmobs_roadrunner: Alexsmobs roadrunner
+    alexsmobs_rocky_roller: Alexsmobs rocky roller
+    alexsmobs_sand_shot: Alexsmobs sand shot
+    alexsmobs_seagull: Alexsmobs seagull
+    alexsmobs_seal: Alexsmobs seal
+    alexsmobs_sea_bear: Alexsmobs sea bear
+    alexsmobs_shark_tooth_arrow: Alexsmobs shark tooth arrow
+    alexsmobs_shoebill: Alexsmobs shoebill
+    alexsmobs_skelewag: Alexsmobs skelewag
+    alexsmobs_skreecher: Alexsmobs skreecher
+    alexsmobs_skunk: Alexsmobs skunk
+    alexsmobs_snow_leopard: Alexsmobs snow leopard
+    alexsmobs_soul_vulture: Alexsmobs soul vulture
+    alexsmobs_spectre: Alexsmobs spectre
+    alexsmobs_squid_grapple: Alexsmobs squid grapple
+    alexsmobs_straddleboard: Alexsmobs straddleboard
+    alexsmobs_straddler: Alexsmobs straddler
+    alexsmobs_stradpole: Alexsmobs stradpole
+    alexsmobs_sugar_glider: Alexsmobs sugar glider
+    alexsmobs_sunbird: Alexsmobs sunbird
+    alexsmobs_tarantula_hawk: Alexsmobs tarantula hawk
+    alexsmobs_tasmanian_devil: Alexsmobs tasmanian devil
+    alexsmobs_tendon_segment: Alexsmobs tendon segment
+    alexsmobs_terrapin: Alexsmobs terrapin
+    alexsmobs_tiger: Alexsmobs tiger
+    alexsmobs_tossed_item: Alexsmobs tossed item
+    alexsmobs_toucan: Alexsmobs toucan
+    alexsmobs_triops: Alexsmobs triops
+    alexsmobs_tusklin: Alexsmobs tusklin
+    alexsmobs_underminer: Alexsmobs underminer
+    alexsmobs_vine_lasso: Alexsmobs vine lasso
+    alexsmobs_void_portal: Alexsmobs void portal
+    alexsmobs_void_worm: Alexsmobs void worm
+    alexsmobs_void_worm_part: Alexsmobs void worm part
+    alexsmobs_void_worm_shot: Alexsmobs void worm shot
+    alexsmobs_warped_mosco: Alexsmobs warped mosco
+    alexsmobs_warped_toad: Alexsmobs warped toad
+    allay: Allay
+    amendments_falling_lantern: Amendments falling lantern
+    amendments_medium_dragon_fireball: Amendments medium dragon fireball
+    amendments_medium_fireball: Amendments medium fireball
+    archers_spirit_wolf: Archers spirit wolf
+    area_effect_cloud: Area effect cloud
+    armadillo: Armadillo
+    armor_stand: Armor stand
+    arrow: Arrow
+    axolotl: Axolotl
+    bat: Bat
+    bclib_chair: Bclib chair
+    bee: Bee
+    betternether_firefly: Betternether firefly
+    betternether_flying_pig: Betternether flying pig
+    betternether_hydrogen_jellyfish: Betternether hydrogen jellyfish
+    betternether_jungle_skeleton: Betternether jungle skeleton
+    betternether_naga: Betternether naga
+    betternether_naga_projectile: Betternether naga projectile
+    betternether_skull: Betternether skull
+    biomesoplenty_boat: Biomesoplenty boat
+    biomesoplenty_chest_boat: Biomesoplenty chest boat
+    blaze: Blaze
+    block_display: Block display
+    boat: Boat
+    bogged: Bogged
+    breeze: Breeze
+    breeze_wind_charge: Breeze wind charge
+    camel: Camel
+    cat: Cat
+    cave_spider: Cave spider
+    chest_boat: Chest boat
+    chest_minecart: Chest minecart
+    chicken: Chicken
+    cod: Cod
+    command_block_minecart: Command block minecart
+    cow: Cow
+    creeper: Creeper
+    decorative_blocks_dummy_entity: Decorative blocks dummy entity
+    dolphin: Dolphin
+    donkey: Donkey
+    dragon_fireball: Dragon fireball
+    drowned: Drowned
+    egg: Egg
+    elder_guardian: Elder guardian
+    enderman: Enderman
+    endermite: Endermite
+    enderzoology_concussion_charge_minecart: Enderzoology concussion charge minecart
+    enderzoology_concussion_creeper: Enderzoology concussion creeper
+    enderzoology_confusing_charge_minecart: Enderzoology confusing charge minecart
+    enderzoology_dire_wolf: Enderzoology dire wolf
+    enderzoology_enderminy: Enderzoology enderminy
+    enderzoology_ender_charge_minecart: Enderzoology ender charge minecart
+    enderzoology_fallen_knight: Enderzoology fallen knight
+    enderzoology_fallen_mount: Enderzoology fallen mount
+    enderzoology_infested_zombie: Enderzoology infested zombie
+    enderzoology_owl: Enderzoology owl
+    enderzoology_owl_egg: Enderzoology owl egg
+    enderzoology_primed_charge: Enderzoology primed charge
+    enderzoology_wither_cat: Enderzoology wither cat
+    enderzoology_wither_witch: Enderzoology wither witch
+    ender_dragon: Ender dragon
+    ender_pearl: Ender pearl
+    end_crystal: End crystal
+    evoker: Evoker
+    evoker_fangs: Evoker fangs
+    experience_bottle: Experience bottle
+    experience_orb: Experience orb
+    eye_of_ender: Eye of ender
+    falling_block: Falling block
+    farmersdelight_rotten_tomato: Farmersdelight rotten tomato
+    fireball: Fireball
+    firework_rocket: Firework rocket
+    fishing_bobber: Fishing bobber
+    fox: Fox
+    frog: Frog
+    furnace_minecart: Furnace minecart
+    ghast: Ghast
+    giant: Giant
+    glow_item_frame: Glow item frame
+    glow_squid: Glow squid
+    goat: Goat
+    guardian: Guardian
+    hoglin: Hoglin
+    hopper_minecart: Hopper minecart
+    horse: Horse
+    husk: Husk
+    illagerinvasion_alchemist: Illagerinvasion alchemist
+    illagerinvasion_archivist: Illagerinvasion archivist
+    illagerinvasion_basher: Illagerinvasion basher
+    illagerinvasion_firecaller: Illagerinvasion firecaller
+    illagerinvasion_flying_magma: Illagerinvasion flying magma
+    illagerinvasion_hatchet: Illagerinvasion hatchet
+    illagerinvasion_inquisitor: Illagerinvasion inquisitor
+    illagerinvasion_invoker: Illagerinvasion invoker
+    illagerinvasion_invoker_fangs: Illagerinvasion invoker fangs
+    illagerinvasion_marauder: Illagerinvasion marauder
+    illagerinvasion_necromancer: Illagerinvasion necromancer
+    illagerinvasion_provoker: Illagerinvasion provoker
+    illagerinvasion_skull_bolt: Illagerinvasion skull bolt
+    illagerinvasion_sorcerer: Illagerinvasion sorcerer
+    illagerinvasion_surrendered: Illagerinvasion surrendered
+    illusioner: Illusioner
+    interaction: Interaction
+    iron_golem: Iron golem
+    item: Item
+    item_display: Item display
+    item_frame: Item frame
+    leash_knot: Leash knot
+    lightning_bolt: Lightning bolt
+    llama: Llama
+    llama_spit: Llama spit
+    magma_cube: Magma cube
+    marker: Marker
+    minecart: Minecart
+    mooshroom: Mooshroom
+    more_useful_copper_copper_bottom_boat: More useful copper copper bottom boat
+    more_useful_copper_copper_golem: More useful copper copper golem
+    more_useful_copper_copper_statue: More useful copper copper statue
+    more_useful_copper_lightning_bottle: More useful copper lightning bottle
+    mule: Mule
+    ocelot: Ocelot
+    ominous_item_spawner: Ominous item spawner
+    painting: Painting
+    paladins_barrier: Paladins barrier
+    paladins_battle_banner: Paladins battle banner
+    paladins_lightwell: Paladins lightwell
+    panda: Panda
+    parrot: Parrot
+    phantom: Phantom
+    pig: Pig
+    piglin: Piglin
+    piglin_brute: Piglin brute
+    pillager: Pillager
+    player: Player
+    polar_bear: Polar bear
+    potion: Potion
+    pufferfish: Pufferfish
+    rabbit: Rabbit
+    ravager: Ravager
+    regions_unexplored_ashen: Regions unexplored ashen
+    regions_unexplored_boat: Regions unexplored boat
+    regions_unexplored_chest_boat: Regions unexplored chest boat
+    salmon: Salmon
+    sheep: Sheep
+    shulker: Shulker
+    shulker_bullet: Shulker bullet
+    silverfish: Silverfish
+    skeleton: Skeleton
+    skeleton_horse: Skeleton horse
+    slime: Slime
+    small_fireball: Small fireball
+    sniffer: Sniffer
+    snowball: Snowball
+    snow_golem: Snow golem
+    spawner_minecart: Spawner minecart
+    spectral_arrow: Spectral arrow
+    spell_engine_spell_area_effect: Spell engine spell area effect
+    spell_engine_spell_model_effect: Spell engine spell model effect
+    spell_engine_spell_projectile: Spell engine spell projectile
+    spider: Spider
+    squid: Squid
+    stray: Stray
+    strider: Strider
+    tadpole: Tadpole
+    text_display: Text display
+    tnt: Tnt
+    tnt_minecart: Tnt minecart
+    trader_llama: Trader llama
+    trident: Trident
+    tropical_fish: Tropical fish
+    turtle: Turtle
+    undergroundworlds_ashan: Undergroundworlds ashan
+    undergroundworlds_black_recluse: Undergroundworlds black recluse
+    undergroundworlds_frozen_zombie: Undergroundworlds frozen zombie
+    undergroundworlds_icy_creeper: Undergroundworlds icy creeper
+    undergroundworlds_jungle_bee: Undergroundworlds jungle bee
+    undergroundworlds_jungle_zombie: Undergroundworlds jungle zombie
+    undergroundworlds_spider_hatchling: Undergroundworlds spider hatchling
+    undergroundworlds_wrapped: Undergroundworlds wrapped
+    unknown: Unknown
+    vex: Vex
+    villager: Villager
+    vindicator: Vindicator
+    wandering_trader: Wandering trader
+    warden: Warden
+    wilderwild_butterfly: Wilderwild butterfly
+    wilderwild_coconut: Wilderwild coconut
+    wilderwild_crab: Wilderwild crab
+    wilderwild_falling_leaves: Wilderwild falling leaves
+    wilderwild_firefly: Wilderwild firefly
+    wilderwild_jellyfish: Wilderwild jellyfish
+    wilderwild_moobloom: Wilderwild moobloom
+    wilderwild_ostrich: Wilderwild ostrich
+    wilderwild_penguin: Wilderwild penguin
+    wilderwild_scorched: Wilderwild scorched
+    wilderwild_tumbleweed: Wilderwild tumbleweed
+    wind_charge: Wind charge
+    witch: Witch
+    wither: Wither
+    wither_skeleton: Wither skeleton
+    wither_skull: Wither skull
+    wizards_arcane_emitter: Wizards arcane emitter
+    wizards_fire_hydra: Wizards fire hydra
+    wizards_frost_elemental: Wizards frost elemental
+    wolf: Wolf
+    zoglin: Zoglin
+    zombie: Zombie
+    zombieawareness_scent: Zombieawareness scent
+    zombie_horse: Zombie horse
+    zombie_villager: Zombie villager
+    zombified_piglin: Zombified piglin
+  # Avoid adding color codes to the enchant name
+  EnchantNames:
+    frost_walker: Frost_Walker
+    swift_sneak: Swift_Sneak
+    straddle_jump: Straddle_Jump
+    punch: Punch
+    protection: Protection
+    blast_protection: Blast_Protection
+    lure: Lure
+    after_burner: After_Burner
+    energize: Energize
+    vorpal_weapon: Vorpal_Weapon
+    silk_touch: Silk_Touch
+    critical_damage: Critical_Damage
+    despise: Despise
+    infinity: Infinity
+    vanishing_curse: Vanishing_Curse
+    kick_back: Kick_Back
+    flame: Flame
+    piercing: Piercing
+    soulfrost: Soulfrost
+    repellent: Repellent
+    lavawax: Lavawax
+    full_auto_retrofit: Full_Auto_Retrofit
+    fire_protection: Fire_Protection
+    haste: Haste
+    sharpness: Sharpness
+    aqua_affinity: Aqua_Affinity
+    binding_curse: Binding_Curse
+    discharge: Discharge
+    bane_of_arthropods: Bane_Of_Arthropods
+    looting: Looting
+    efficiency: Efficiency
+    featherweight_munitions: Featherweight_Munitions
+    serpentfriend: Serpentfriend
+    voltaic_shot: Voltaic_Shot
+    critical_chance: Critical_Chance
+    quick_charge: Quick_Charge
+    ensnaring: Ensnaring
+    grappling_bobber: Grappling_Bobber
+    soulbound: Soulbound
+    magic_protection: Magic_Protection
+    loyalty: Loyalty
+    decay: Decay
+    feather_falling: Feather_Falling
+    unbreaking: Unbreaking
+    knockback: Knockback
+    projectile_protection: Projectile_Protection
+    purification: Purification
+    respiration: Respiration
+    board_return: Board_Return
+    descent: Descent
+    impaling: Impaling
+    smite: Smite
+    spell_power: Spell_Power
+    luck_of_the_sea: Luck_Of_The_Sea
+    thorns: Thorns
+    multishot: Multishot
+    fire_aspect: Fire_Aspect
+    breach: Breach
+    depth_strider: Depth_Strider
+    ruby_fire: Ruby_Fire
+    wind_burst: Wind_Burst
+    auto_loading_holster: Auto_Loading_Holster
+    power: Power
+    withering: Withering
+    perfect_parry: Perfect_Parry
+    blasting_impression: Blasting_Impression
+    soul_speed: Soul_Speed
+    density: Density
+    recall: Recall
+    mending: Mending
+    riptide: Riptide
+    sweeping_edge: Sweeping_Edge
+    sunfire: Sunfire
+    withering_munitions: Withering_Munitions
+    fortune: Fortune
+    lolths_curse: Lolths_Curse
+    channeling: Channeling
+    spell_infinity: Spell_Infinity
+    backstabbing: Backstabbing
+    obsidian_breaker: Obsidian_Breaker
+  PotionEffectAliases:
+    dolphinsgrace:
+    - Dolphins grace
+    oozing:
+    - Oozing
+    infested:
+    - Infested
+    saturation:
+    - Saturation
+    heroofthevillage:
+    - Hero of the village
+    jumpboost:
+    - Jump boost
+    regeneration:
+    - Regeneration
+    speed:
+    - Speed
+    hunger:
+    - Hunger
+    invisibility:
+    - Invisibility
+    windcharged:
+    - Wind charged
+    badomen:
+    - Bad omen
+    strength:
+    - Strength
+    slowness:
+    - Slowness
+    conduitpower:
+    - Conduit power
+    wither:
+    - Wither
+    nausea:
+    - Nausea
+    slowfalling:
+    - Slow falling
+    healthboost:
+    - Health boost
+    resistance:
+    - Resistance
+    nightvision:
+    - Night vision
+    unluck:
+    - Unluck
+    absorption:
+    - Absorption
+    waterbreathing:
+    - Water breathing
+    poison:
+    - Poison
+    blindness:
+    - Blindness
+    instanthealth:
+    - Instant health
+    glowing:
+    - Glowing
+    levitation:
+    - Levitation
+    fireresistance:
+    - Fire resistance
+    instantdamage:
+    - Instant damage
+    haste:
+    - Haste
+    darkness:
+    - Darkness
+    weakness:
+    - Weakness
+    weaving:
+    - Weaving
+    luck:
+    - Luck
+    raidomen:
+    - Raid omen
+    trialomen:
+    - Trial omen
+    miningfatigue:
+    - Mining fatigue
+dialog:
+  signEditor: Sign Editor
+  update: Update
+  save: Save
+  close: Close
+  line: Line [line]
+direction:
+  n: North
+  ne: North East
+  e: East
+  se: South East
+  s: South
+  sw: South West
+  w: West
+  nw: North West
+modify:
+  middlemouse: '{gcn}Middle mouse click to edit'
+  qButtonEdit: '{gcn}Click Q to edit'
+  newItem: '{gcp}Place new item here'
+  newLine: '{gcn}<NewLine>'
+  newLineHover: '{gcp}Add new line'
+  newPage: '{gcn}<NewPage>'
+  newPageHover: '{gcp}Create new page'
+  removePage: '{gcw}<RemovePage>'
+  removePageHover: '{gcw}Remove page'
+  deleteSymbol: ' {gcw}[X]'
+  deleteSymbolHover: '{gcw}Delete {gcs}[text]'
+  extraEditSymbol: ' {gcp}!'
+  addSymbol: '{gcu}[+]'
+  addSymbolHover: '{gcu}Add new'
+  cancelSymbol: ' {gcn}&l[X]'
+  cancelSymbolHover: '{gcn}Cancel'
+  acceptSymbol: ' {gcu}&l[✔]'
+  acceptSymbolHover: '{gcu}Accept'
+  denySymbol: ' {gcd}&l[X]'
+  denySymbolHover: '{gcw}Deny'
+  enabledSymbol: '{gcu}[+]'
+  disabledSymbol: '{gcw}[-]'
+  enabled: '{gcu}Enabled'
+  disabled: '{gcw}Disabled'
+  running: '{gcp}Running'
+  paused: '{gcw}Paused'
+  editSymbol: '{gcs}✎'
+  editSymbolHover: '{gcp}Edit {gcs}[text]'
+  editLineColor: '&f'
+  listUpSymbol: '{gcp}⇑'
+  listUpSymbolHover: '{gcp}Up'
+  listDownSymbol: '{gcp}⇓'
+  listDownSymbolHover: '{gcp}Down'
+  listNumbering: '{gcs}[number]. '
+  listAlign: '&80'
+  ChangeHover: '{gcp}Click to change'
+  ChangeCommands: '{gcp}Commands'
+  enabledColor: '{gcu}'
+  disabledColor: '{gcd}'
+  commandTitle: ' {gcp}--- {gcs}[name] {gcp}---'
+  commandList: ' {gcs}[command]  '
+  emptyLine: '{gcn}[Empty line]'
+  commandEdit: '{gcp}Edit list'
+  nameAddInfo: '{gcp}Enter new name. Type {gcs}cancel {gcp}to cancel'
+  lineAddInfo: '{gcp}Enter new line. Type {gcs}cancel {gcp}to cancel'
+  commandAddInfo: '{gcp}Enter new command. Type {gcs}cancel {gcp}to cancel'
+  commandAddInformationHover: "{gcp}[playerName] can be used to get player name \n\
+    {gcp}To include delay in commands: \n{gcp}delay! 5 \n{gcp}Specialized commands\
+    \ are supported. More info at \n{gcp}https://www.zrips.net/cmi/commands/specialized/"
+  commandEditInfo: '{gcp}Click to paste old text. Type {gcs}cancel {gcp}to cancel
+    action'
+  listLimit: '{gcp}List can''t be bigger than {gcs}[amount] {gcp}entries'
+  commandEditInfoHover: '{gcp}Click to paste old text'
+teleportation:
+  relocation: '!actionbar!{gcd}Your teleport location was obstructed. You have been
+    teleported to a safe location.'
+econ:
+  noMoney: '{gcw}You have no money'
+  charged: '!actionbar!{gcp}Charged: {gcs}[amount]'
+  notEnoughMoney: '{gcw}You don''t have enough money. Required ({gcs}[amount]{gcw})'
+  tooMuchMoney: '{gcw}You have too much money'
+Selection:
+  SelectPoints: '{gcw}Select 2 points with selection tool! AKA: {gcs}[tool]'
+  PrimaryPoint: '{gcp}Placed {gcs}Primary {gcp}Selection Point [point]'
+  SecondaryPoint: '{gcp}Placed {gcs}Secondary {gcp}Selection Point [point]'
+  CoordsTop: '{gcp}X:{gcs}[x] {gcp}Y:{gcs}[y] {gcp}Z:{gcs}[z]'
+  CoordsBottom: '{gcp}X:{gcs}[x] {gcp}Y:{gcs}[y] {gcp}Z:{gcs}[z]'
+  Area: '{gcn}[world] {gcp}({gcs}[x1]:[y1]:[z1] {gcp}[x2]:[y2]:[z2]{gcp})'
+Location:
+  Title: '{gcp}Players location'
+  Killer: '{gcp}Killer: {gcs}[killer]'
+  OneLiner: '{gcp}Location: {gcs}[location]'
+  DeathReason: '{gcp}Death Reason: {gcs}[reason]'
+  Full: '{gcp}[world] {gcs}[x]{gcp}:{gcs}[y]{gcp}:{gcs}[z]'
+  World: '{gcp}World: {gcs}[world]'
+  X: '{gcp}X: {gcs}[x]'
+  Y: '{gcp}Y: {gcs}[y]'
+  Z: '{gcp}Z: {gcs}[z]'
+  Pitch: '{gcp}Pitch: {gcs}[pitch]'
+  Yaw: '{gcp}Yaw: {gcs}[yaw]'
+  WorldNames:
+  - world-&2World
+  - world/DIM1-&2World/dim1
+  - world/DIM-1-&2World/dim-1
+Locations: '{gcp}Locations: '
+command:
+  help:
+    output:
+      usage: '&eUsage: &7%usage%'
+      cmdInfoFormat: '[command] &f- &e[description]'
+      cmdFormat: '&6/[command]&f[arguments]'
+      helpPageDescription: '&e* [description]'
+      explanation: '&e * [explanation]'
+      title: '&e------ ======= &6Help&e &e======= ------'
+  nocmd:
+    help:
+      info: '&eShows all available commands'
+      args: ''
+  clearcache:
+    help:
+      info: '&eClear cache'
+      args: ''
+  reload:
+    help:
+      info: '&eReloads plugins config and locale files'
+      args: ''
+    info:
+      feedback: '&6CMIL Configs and locale files reloaded! Took [ms]ms'
+      failedConfig: '&4Failed to load config file! Check spelling!'
+      failedLocale: '&4Failed to load locale file! Check spelling!'

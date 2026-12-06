@@ -1,0 +1,34 @@
+# MuteChatPlus Configuration
+# 
+# This plugin allows server administrators to mute the global chat
+# while allowing certain players to continue speaking.
+
+# Messages Configuration
+messages:
+  muted-chat: "&c⚠ The chat is currently muted! You cannot send messages."
+  chat-muted: "&c⚠ &7The server chat has been &cmuted &7by a staff member."
+  chat-unmuted: "&a✓ &7The server chat has been &aunmuted&7."
+  no-permission: "&c✗ You don't have permission to use this command!"
+  bypass-enabled: "&a✓ &7You can now bypass the muted chat."
+  bypass-disabled: "&c✗ &7You can no longer bypass the muted chat."
+  bypass-added: "&a✓ &7Chat bypass has been enabled for %s."
+  bypass-removed: "&c✗ &7Chat bypass has been disabled for %s."
+  player-not-found: "&c✗ &7That player could not be found!"
+  bypass-chat-notification: "&7[&dBypass&7] &b%s&8: &f%s"
+
+# Features Configuration
+features:
+  # Whether to add a prefix to messages sent by bypass players
+  use-muted-chat-prefix: true
+  
+  # Prefix for bypass messages during muted chat
+  muted-chat-prefix: "&7[&dBypass&7] "
+  
+  # Whether to notify staff when bypass players send messages
+  notify-staff-on-bypass-chat: true
+  
+# Permissions Configuration
+permissions:
+  bypass: "mutechatplus.bypass"
+  mute: "mutechatplus.mute"
+  manage-bypass: "mutechatplus.manage.bypass"

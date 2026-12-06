@@ -1,0 +1,17 @@
+kingdoms-version: 1.17.26
+server-version: 1.21.1
+data-version: 1
+at: 1792915102937
+database-type: H2
+backup-method: DIRECT_H2
+backup-version: 2.3.232
+elements:
+  - Data
+  - Configs
+data:
+  KINGDOMS: 1
+  LANDS: 3
+  NATIONS: 1
+  MTG: 0
+  GLOBALS: 1
+  PLAYERS: 1
